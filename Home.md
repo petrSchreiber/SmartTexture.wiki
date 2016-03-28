@@ -22,3 +22,6 @@ _Make_ can take up to 3 parameters:
 - anisotropy level
 
 Once this is done, you can bind the texture and start using it!
+##Where to get support
+Please join us at the heart of ThinBASIC - at official forums. There is dedicated [discussion]
+(http://www.thinbasic.com/community/showthread.php?12676-SmartTexture-unit-for-texture-loading)

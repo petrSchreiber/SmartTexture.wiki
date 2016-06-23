@@ -10,7 +10,7 @@ Since then, you should be able to reference it easily as:
 
 ## Examples of usage
 You need to perform just two actions - load the data, and send it to GPU.
-This is achieve via two simple functions, called on SmartTexture variable.
+This is achieved via two simple functions, called on SmartTexture variable.
 
     dim t as SmartTexture
     t.FromFile("C:\myImage.png")
